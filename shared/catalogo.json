@@ -12406,11 +12406,11 @@
       "Subcategoria": "Aceites",
       "Tipo": "Rentable",
       "Precio_Venta": "$4.350,00",
-      "Uni Dto": "3",
-      "Dto": "15%",
-      "Precio_Mayorista": "$3.700,00",
-      "promo": "",
-      "Precio_Promo": "$4.350,00",
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$4.350,00",
+      "promo": "15%",
+      "Precio_Promo": "$3.700,00",
       "Precio_Promo_Mayorista": "$3.700,00"
     },
     {
@@ -12810,13 +12810,13 @@
       "Categoría": "Almacén",
       "Subcategoria": "Repostería y Postres",
       "Tipo": "Rentable",
-      "Precio_Venta": "$3.750,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$3.750,00",
-      "promo": "20%",
-      "Precio_Promo": "$3.000,00",
-      "Precio_Promo_Mayorista": "$3.000,00"
+      "Precio_Venta": "$3.300,00",
+      "Uni Dto": "2",
+      "Dto": "10%",
+      "Precio_Mayorista": "$2.950,00",
+      "promo": "",
+      "Precio_Promo": "$3.300,00",
+      "Precio_Promo_Mayorista": "$2.950,00"
     },
     {
       "Id": "33",
@@ -13096,12 +13096,12 @@
       "Subcategoria": "Vinagres",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.000,00",
-      "Uni Dto": "4",
-      "Dto": "10%",
+      "Uni Dto": "3",
+      "Dto": "8%",
       "Precio_Mayorista": "$900,00",
-      "promo": "",
-      "Precio_Promo": "$1.000,00",
-      "Precio_Promo_Mayorista": "$900,00"
+      "promo": "15%",
+      "Precio_Promo": "$850,00",
+      "Precio_Promo_Mayorista": "$800,00"
     },
     {
       "Id": "58",
@@ -13114,9 +13114,9 @@
       "Uni Dto": "2",
       "Dto": "8%",
       "Precio_Mayorista": "$1.300,00",
-      "promo": "",
-      "Precio_Promo": "$1.400,00",
-      "Precio_Promo_Mayorista": "$1.300,00"
+      "promo": "15%",
+      "Precio_Promo": "$1.200,00",
+      "Precio_Promo_Mayorista": "$1.100,00"
     },
     {
       "Id": "59",
@@ -13126,12 +13126,12 @@
       "Subcategoria": "Vinagres",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.550,00",
-      "Uni Dto": "4",
+      "Uni Dto": "3",
       "Dto": "8%",
       "Precio_Mayorista": "$1.450,00",
-      "promo": "",
-      "Precio_Promo": "$1.550,00",
-      "Precio_Promo_Mayorista": "$1.450,00"
+      "promo": "15%",
+      "Precio_Promo": "$1.300,00",
+      "Precio_Promo_Mayorista": "$1.200,00"
     },
     {
       "Id": "60",
@@ -13144,9 +13144,9 @@
       "Uni Dto": "2",
       "Dto": "8%",
       "Precio_Mayorista": "$2.150,00",
-      "promo": "",
-      "Precio_Promo": "$2.350,00",
-      "Precio_Promo_Mayorista": "$2.150,00"
+      "promo": "15%",
+      "Precio_Promo": "$2.000,00",
+      "Precio_Promo_Mayorista": "$1.850,00"
     },
     {
       "Id": "61",
@@ -13156,12 +13156,12 @@
       "Subcategoria": "Vinagres",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.900,00",
-      "Uni Dto": "4",
+      "Uni Dto": "3",
       "Dto": "8%",
       "Precio_Mayorista": "$1.750,00",
-      "promo": "",
-      "Precio_Promo": "$1.900,00",
-      "Precio_Promo_Mayorista": "$1.750,00"
+      "promo": "15%",
+      "Precio_Promo": "$1.600,00",
+      "Precio_Promo_Mayorista": "$1.450,00"
     },
     {
       "Id": "62",
@@ -13174,9 +13174,9 @@
       "Uni Dto": "2",
       "Dto": "8%",
       "Precio_Mayorista": "$3.350,00",
-      "promo": "",
-      "Precio_Promo": "$3.650,00",
-      "Precio_Promo_Mayorista": "$3.350,00"
+      "promo": "15%",
+      "Precio_Promo": "$3.100,00",
+      "Precio_Promo_Mayorista": "$2.850,00"
     },
     {
       "Id": "63",
@@ -13186,12 +13186,12 @@
       "Subcategoria": "Vinagres",
       "Tipo": "Rentable",
       "Precio_Venta": "$4.600,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$4.600,00",
-      "promo": "12%",
-      "Precio_Promo": "$4.050,00",
-      "Precio_Promo_Mayorista": "$4.050,00"
+      "Uni Dto": "2",
+      "Dto": "8%",
+      "Precio_Mayorista": "$4.250,00",
+      "promo": "",
+      "Precio_Promo": "$4.600,00",
+      "Precio_Promo_Mayorista": "$4.250,00"
     },
     {
       "Id": "64",
@@ -13201,12 +13201,12 @@
       "Subcategoria": "Vinagres",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.850,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$2.850,00",
-      "promo": "12%",
-      "Precio_Promo": "$2.500,00",
-      "Precio_Promo_Mayorista": "$2.500,00"
+      "Uni Dto": "2",
+      "Dto": "8%",
+      "Precio_Mayorista": "$2.600,00",
+      "promo": "",
+      "Precio_Promo": "$2.850,00",
+      "Precio_Promo_Mayorista": "$2.600,00"
     },
     {
       "Id": "65",
@@ -14131,12 +14131,12 @@
       "Subcategoria": "Conservas",
       "Tipo": "Rentable",
       "Precio_Venta": "$3.350,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$3.100,00",
-      "promo": "",
-      "Precio_Promo": "$3.350,00",
-      "Precio_Promo_Mayorista": "$3.100,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$3.350,00",
+      "promo": "10%",
+      "Precio_Promo": "$3.000,00",
+      "Precio_Promo_Mayorista": "$3.000,00"
     },
     {
       "Id": "134",
@@ -14146,11 +14146,11 @@
       "Subcategoria": "Conservas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.050,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$950,00",
-      "promo": "",
-      "Precio_Promo": "$1.050,00",
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.050,00",
+      "promo": "10%",
+      "Precio_Promo": "$950,00",
       "Precio_Promo_Mayorista": "$950,00"
     },
     {
@@ -14161,12 +14161,12 @@
       "Subcategoria": "Conservas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.350,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$1.250,00",
-      "promo": "",
-      "Precio_Promo": "$1.350,00",
-      "Precio_Promo_Mayorista": "$1.250,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.350,00",
+      "promo": "10%",
+      "Precio_Promo": "$1.200,00",
+      "Precio_Promo_Mayorista": "$1.200,00"
     },
     {
       "Id": "136",
@@ -14176,11 +14176,11 @@
       "Subcategoria": "Conservas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.600,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$1.450,00",
-      "promo": "",
-      "Precio_Promo": "$1.600,00",
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.600,00",
+      "promo": "10%",
+      "Precio_Promo": "$1.450,00",
       "Precio_Promo_Mayorista": "$1.450,00"
     },
     {
@@ -14191,11 +14191,11 @@
       "Subcategoria": "Conservas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.650,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$1.500,00",
-      "promo": "",
-      "Precio_Promo": "$1.650,00",
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.650,00",
+      "promo": "10%",
+      "Precio_Promo": "$1.500,00",
       "Precio_Promo_Mayorista": "$1.500,00"
     },
     {
@@ -14206,12 +14206,12 @@
       "Subcategoria": "Conservas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.850,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$1.700,00",
-      "promo": "",
-      "Precio_Promo": "$1.850,00",
-      "Precio_Promo_Mayorista": "$1.700,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.850,00",
+      "promo": "10%",
+      "Precio_Promo": "$1.650,00",
+      "Precio_Promo_Mayorista": "$1.650,00"
     },
     {
       "Id": "139",
@@ -14790,13 +14790,13 @@
       "Categoría": "Desayuno y Mediatarde",
       "Subcategoria": "Café",
       "Tipo": "Ancla",
-      "Precio_Venta": "$7.100,00",
+      "Precio_Venta": "$7.400,00",
       "Uni Dto": "",
       "Dto": "",
-      "Precio_Mayorista": "$7.100,00",
-      "promo": "5%",
-      "Precio_Promo": "$6.750,00",
-      "Precio_Promo_Mayorista": "$6.750,00"
+      "Precio_Mayorista": "$7.400,00",
+      "promo": "20%",
+      "Precio_Promo": "$5.900,00",
+      "Precio_Promo_Mayorista": "$5.900,00"
     },
     {
       "Id": "178",
@@ -15106,12 +15106,12 @@
       "Subcategoria": "Yerba Mate",
       "Tipo": "Ancla",
       "Precio_Venta": "$5.350,00",
-      "Uni Dto": "2",
-      "Dto": "5%",
-      "Precio_Mayorista": "$5.100,00",
-      "promo": "",
-      "Precio_Promo": "$5.350,00",
-      "Precio_Promo_Mayorista": "$5.100,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$5.350,00",
+      "promo": "10%",
+      "Precio_Promo": "$4.800,00",
+      "Precio_Promo_Mayorista": "$4.800,00"
     },
     {
       "Id": "201",
@@ -15121,12 +15121,12 @@
       "Subcategoria": "Yerba Mate",
       "Tipo": "Ancla",
       "Precio_Venta": "$5.350,00",
-      "Uni Dto": "2",
-      "Dto": "5%",
-      "Precio_Mayorista": "$5.100,00",
-      "promo": "",
-      "Precio_Promo": "$5.350,00",
-      "Precio_Promo_Mayorista": "$5.100,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$5.350,00",
+      "promo": "10%",
+      "Precio_Promo": "$4.800,00",
+      "Precio_Promo_Mayorista": "$4.800,00"
     },
     {
       "Id": "202",
@@ -15571,12 +15571,12 @@
       "Subcategoria": "Magdalenas y Budines",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.100,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$1.950,00",
-      "promo": "",
-      "Precio_Promo": "$2.100,00",
-      "Precio_Promo_Mayorista": "$1.950,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$2.100,00",
+      "promo": "15%",
+      "Precio_Promo": "$1.800,00",
+      "Precio_Promo_Mayorista": "$1.800,00"
     },
     {
       "Id": "233",
@@ -15946,12 +15946,12 @@
       "Subcategoria": "Chocolatadas",
       "Tipo": "Rentable",
       "Precio_Venta": "$3.000,00",
-      "Uni Dto": "3",
-      "Dto": "10%",
-      "Precio_Mayorista": "$2.700,00",
-      "promo": "",
-      "Precio_Promo": "$3.000,00",
-      "Precio_Promo_Mayorista": "$2.700,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$3.000,00",
+      "promo": "15%",
+      "Precio_Promo": "$2.550,00",
+      "Precio_Promo_Mayorista": "$2.550,00"
     },
     {
       "Id": "270",
@@ -16111,11 +16111,11 @@
       "Subcategoria": "Dulces y Endulzantes",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.650,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$2.650,00",
-      "promo": "15%",
-      "Precio_Promo": "$2.250,00",
+      "Uni Dto": "2",
+      "Dto": "15%",
+      "Precio_Mayorista": "$2.250,00",
+      "promo": "",
+      "Precio_Promo": "$2.650,00",
       "Precio_Promo_Mayorista": "$2.250,00"
     },
     {
@@ -16156,11 +16156,11 @@
       "Subcategoria": "Dulces y Endulzantes",
       "Tipo": "Rentable",
       "Precio_Venta": "$3.000,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$3.000,00",
-      "promo": "15%",
-      "Precio_Promo": "$2.550,00",
+      "Uni Dto": "2",
+      "Dto": "15%",
+      "Precio_Mayorista": "$2.550,00",
+      "promo": "",
+      "Precio_Promo": "$3.000,00",
       "Precio_Promo_Mayorista": "$2.550,00"
     },
     {
@@ -16231,12 +16231,12 @@
       "Subcategoria": "Aceites",
       "Tipo": "Rentable",
       "Precio_Venta": "$8.000,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$8.000,00",
-      "promo": "15%",
-      "Precio_Promo": "$6.800,00",
-      "Precio_Promo_Mayorista": "$6.800,00"
+      "Uni Dto": "3",
+      "Dto": "12%",
+      "Precio_Mayorista": "$7.050,00",
+      "promo": "",
+      "Precio_Promo": "$8.000,00",
+      "Precio_Promo_Mayorista": "$7.050,00"
     },
     {
       "Id": "295",
@@ -16246,12 +16246,12 @@
       "Subcategoria": "Aceites",
       "Tipo": "Rentable",
       "Precio_Venta": "$14.000,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$14.000,00",
-      "promo": "15%",
-      "Precio_Promo": "$11.900,00",
-      "Precio_Promo_Mayorista": "$11.900,00"
+      "Uni Dto": "2",
+      "Dto": "12%",
+      "Precio_Mayorista": "$12.300,00",
+      "promo": "",
+      "Precio_Promo": "$14.000,00",
+      "Precio_Promo_Mayorista": "$12.300,00"
     },
     {
       "Id": "296",
@@ -17641,12 +17641,12 @@
       "Subcategoria": "Lavandería",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.500,00",
-      "Uni Dto": "3",
-      "Dto": "15%",
-      "Precio_Mayorista": "$2.150,00",
-      "promo": "",
-      "Precio_Promo": "$2.500,00",
-      "Precio_Promo_Mayorista": "$2.150,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$2.500,00",
+      "promo": "20%",
+      "Precio_Promo": "$2.000,00",
+      "Precio_Promo_Mayorista": "$2.000,00"
     },
     {
       "Id": "411",
@@ -17656,12 +17656,12 @@
       "Subcategoria": "Lavandería",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.250,00",
-      "Uni Dto": "3",
-      "Dto": "15%",
-      "Precio_Mayorista": "$1.900,00",
-      "promo": "",
-      "Precio_Promo": "$2.250,00",
-      "Precio_Promo_Mayorista": "$1.900,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$2.250,00",
+      "promo": "20%",
+      "Precio_Promo": "$1.800,00",
+      "Precio_Promo_Mayorista": "$1.800,00"
     },
     {
       "Id": "412",
@@ -17806,11 +17806,11 @@
       "Subcategoria": "Encendedores y Fósforos",
       "Tipo": "Rentable",
       "Precio_Venta": "$3.350,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$3.350,00",
-      "promo": "15%",
-      "Precio_Promo": "$2.850,00",
+      "Uni Dto": "2",
+      "Dto": "15%",
+      "Precio_Mayorista": "$2.850,00",
+      "promo": "",
+      "Precio_Promo": "$3.350,00",
       "Precio_Promo_Mayorista": "$2.850,00"
     },
     {
@@ -17851,12 +17851,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.700,00",
-      "Uni Dto": "3",
-      "Dto": "20%",
-      "Precio_Mayorista": "$1.350,00",
-      "promo": "",
-      "Precio_Promo": "$1.700,00",
-      "Precio_Promo_Mayorista": "$1.350,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.700,00",
+      "promo": "30%",
+      "Precio_Promo": "$1.200,00",
+      "Precio_Promo_Mayorista": "$1.200,00"
     },
     {
       "Id": "429",
@@ -17866,12 +17866,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.800,00",
-      "Uni Dto": "3",
-      "Dto": "20%",
-      "Precio_Mayorista": "$1.450,00",
-      "promo": "",
-      "Precio_Promo": "$1.800,00",
-      "Precio_Promo_Mayorista": "$1.450,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.800,00",
+      "promo": "30%",
+      "Precio_Promo": "$1.250,00",
+      "Precio_Promo_Mayorista": "$1.250,00"
     },
     {
       "Id": "430",
@@ -17881,12 +17881,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.900,00",
-      "Uni Dto": "3",
-      "Dto": "20%",
-      "Precio_Mayorista": "$1.500,00",
-      "promo": "",
-      "Precio_Promo": "$1.900,00",
-      "Precio_Promo_Mayorista": "$1.500,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.900,00",
+      "promo": "30%",
+      "Precio_Promo": "$1.350,00",
+      "Precio_Promo_Mayorista": "$1.350,00"
     },
     {
       "Id": "431",
@@ -17896,12 +17896,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.900,00",
-      "Uni Dto": "3",
-      "Dto": "20%",
-      "Precio_Mayorista": "$1.500,00",
-      "promo": "",
-      "Precio_Promo": "$1.900,00",
-      "Precio_Promo_Mayorista": "$1.500,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.900,00",
+      "promo": "30%",
+      "Precio_Promo": "$1.350,00",
+      "Precio_Promo_Mayorista": "$1.350,00"
     },
     {
       "Id": "432",
@@ -17911,12 +17911,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.250,00",
-      "Uni Dto": "3",
-      "Dto": "20%",
-      "Precio_Mayorista": "$1.800,00",
-      "promo": "",
-      "Precio_Promo": "$2.250,00",
-      "Precio_Promo_Mayorista": "$1.800,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$2.250,00",
+      "promo": "30%",
+      "Precio_Promo": "$1.600,00",
+      "Precio_Promo_Mayorista": "$1.600,00"
     },
     {
       "Id": "433",
@@ -17926,12 +17926,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.250,00",
-      "Uni Dto": "3",
-      "Dto": "20%",
-      "Precio_Mayorista": "$1.800,00",
-      "promo": "",
-      "Precio_Promo": "$2.250,00",
-      "Precio_Promo_Mayorista": "$1.800,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$2.250,00",
+      "promo": "30%",
+      "Precio_Promo": "$1.600,00",
+      "Precio_Promo_Mayorista": "$1.600,00"
     },
     {
       "Id": "434",
@@ -17941,12 +17941,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$5.500,00",
-      "Uni Dto": "2",
-      "Dto": "20%",
-      "Precio_Mayorista": "$4.400,00",
-      "promo": "",
-      "Precio_Promo": "$5.500,00",
-      "Precio_Promo_Mayorista": "$4.400,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$5.500,00",
+      "promo": "25%",
+      "Precio_Promo": "$4.150,00",
+      "Precio_Promo_Mayorista": "$4.150,00"
     },
     {
       "Id": "435",
@@ -17956,12 +17956,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$6.250,00",
-      "Uni Dto": "2",
-      "Dto": "15%",
-      "Precio_Mayorista": "$5.300,00",
-      "promo": "",
-      "Precio_Promo": "$6.250,00",
-      "Precio_Promo_Mayorista": "$5.300,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$6.250,00",
+      "promo": "25%",
+      "Precio_Promo": "$4.700,00",
+      "Precio_Promo_Mayorista": "$4.700,00"
     },
     {
       "Id": "436",
@@ -17971,12 +17971,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$6.400,00",
-      "Uni Dto": "2",
-      "Dto": "15%",
-      "Precio_Mayorista": "$5.450,00",
-      "promo": "",
-      "Precio_Promo": "$6.400,00",
-      "Precio_Promo_Mayorista": "$5.450,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$6.400,00",
+      "promo": "25%",
+      "Precio_Promo": "$4.800,00",
+      "Precio_Promo_Mayorista": "$4.800,00"
     },
     {
       "Id": "437",
@@ -17986,12 +17986,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$7.800,00",
-      "Uni Dto": "2",
-      "Dto": "15%",
-      "Precio_Mayorista": "$6.650,00",
-      "promo": "",
-      "Precio_Promo": "$7.800,00",
-      "Precio_Promo_Mayorista": "$6.650,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$7.800,00",
+      "promo": "25%",
+      "Precio_Promo": "$5.850,00",
+      "Precio_Promo_Mayorista": "$5.850,00"
     },
     {
       "Id": "438",
@@ -18001,12 +18001,12 @@
       "Subcategoria": "Iluminación",
       "Tipo": "Rentable",
       "Precio_Venta": "$12.500,00",
-      "Uni Dto": "2",
-      "Dto": "15%",
-      "Precio_Mayorista": "$10.650,00",
-      "promo": "",
-      "Precio_Promo": "$12.500,00",
-      "Precio_Promo_Mayorista": "$10.650,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$12.500,00",
+      "promo": "25%",
+      "Precio_Promo": "$9.400,00",
+      "Precio_Promo_Mayorista": "$9.400,00"
     },
     {
       "Id": "439",
@@ -18616,12 +18616,12 @@
       "Subcategoria": "Jugos",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.450,00",
-      "Uni Dto": "3",
-      "Dto": "10%",
-      "Precio_Mayorista": "$1.300,00",
-      "promo": "",
-      "Precio_Promo": "$1.450,00",
-      "Precio_Promo_Mayorista": "$1.300,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.450,00",
+      "promo": "20%",
+      "Precio_Promo": "$1.150,00",
+      "Precio_Promo_Mayorista": "$1.150,00"
     },
     {
       "Id": "494",
@@ -18631,12 +18631,12 @@
       "Subcategoria": "Jugos",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.450,00",
-      "Uni Dto": "3",
-      "Dto": "10%",
-      "Precio_Mayorista": "$1.300,00",
-      "promo": "",
-      "Precio_Promo": "$1.450,00",
-      "Precio_Promo_Mayorista": "$1.300,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.450,00",
+      "promo": "20%",
+      "Precio_Promo": "$1.150,00",
+      "Precio_Promo_Mayorista": "$1.150,00"
     },
     {
       "Id": "496",
@@ -19141,12 +19141,12 @@
       "Subcategoria": "Snacks Salados",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.500,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.500,00",
-      "promo": "15%",
-      "Precio_Promo": "$1.300,00",
-      "Precio_Promo_Mayorista": "$1.300,00"
+      "Uni Dto": "3",
+      "Dto": "10%",
+      "Precio_Mayorista": "$1.350,00",
+      "promo": "",
+      "Precio_Promo": "$1.500,00",
+      "Precio_Promo_Mayorista": "$1.350,00"
     },
     {
       "Id": "530",
@@ -19156,12 +19156,12 @@
       "Subcategoria": "Snacks Salados",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.500,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.500,00",
-      "promo": "15%",
-      "Precio_Promo": "$1.300,00",
-      "Precio_Promo_Mayorista": "$1.300,00"
+      "Uni Dto": "3",
+      "Dto": "10%",
+      "Precio_Mayorista": "$1.350,00",
+      "promo": "",
+      "Precio_Promo": "$1.500,00",
+      "Precio_Promo_Mayorista": "$1.350,00"
     },
     {
       "Id": "531",
@@ -19171,12 +19171,12 @@
       "Subcategoria": "Snacks Salados",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.500,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.500,00",
-      "promo": "15%",
-      "Precio_Promo": "$1.300,00",
-      "Precio_Promo_Mayorista": "$1.300,00"
+      "Uni Dto": "3",
+      "Dto": "10%",
+      "Precio_Mayorista": "$1.350,00",
+      "promo": "",
+      "Precio_Promo": "$1.500,00",
+      "Precio_Promo_Mayorista": "$1.350,00"
     },
     {
       "Id": "532",
@@ -19396,12 +19396,12 @@
       "Subcategoria": "Snacks Saludables",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.900,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$1.750,00",
-      "promo": "",
-      "Precio_Promo": "$1.900,00",
-      "Precio_Promo_Mayorista": "$1.750,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.900,00",
+      "promo": "12%",
+      "Precio_Promo": "$1.650,00",
+      "Precio_Promo_Mayorista": "$1.650,00"
     },
     {
       "Id": "547",
@@ -19411,12 +19411,12 @@
       "Subcategoria": "Snacks Saludables",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.900,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$1.750,00",
-      "promo": "",
-      "Precio_Promo": "$1.900,00",
-      "Precio_Promo_Mayorista": "$1.750,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.900,00",
+      "promo": "12%",
+      "Precio_Promo": "$1.650,00",
+      "Precio_Promo_Mayorista": "$1.650,00"
     },
     {
       "Id": "548",
@@ -19426,12 +19426,12 @@
       "Subcategoria": "Snacks Saludables",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.900,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$1.750,00",
-      "promo": "",
-      "Precio_Promo": "$1.900,00",
-      "Precio_Promo_Mayorista": "$1.750,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.900,00",
+      "promo": "12%",
+      "Precio_Promo": "$1.650,00",
+      "Precio_Promo_Mayorista": "$1.650,00"
     },
     {
       "Id": "549",
@@ -19441,12 +19441,12 @@
       "Subcategoria": "Snacks Saludables",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.900,00",
-      "Uni Dto": "3",
-      "Dto": "8%",
-      "Precio_Mayorista": "$1.750,00",
-      "promo": "",
-      "Precio_Promo": "$1.900,00",
-      "Precio_Promo_Mayorista": "$1.750,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$1.900,00",
+      "promo": "12%",
+      "Precio_Promo": "$1.650,00",
+      "Precio_Promo_Mayorista": "$1.650,00"
     },
     {
       "Id": "550",
@@ -19532,11 +19532,11 @@
       "Tipo": "Rentable",
       "Precio_Venta": "$10.600,00",
       "Uni Dto": "2",
-      "Dto": "6%",
-      "Precio_Mayorista": "$9.950,00",
-      "promo": "",
-      "Precio_Promo": "$10.600,00",
-      "Precio_Promo_Mayorista": "$9.950,00"
+      "Dto": "10%",
+      "Precio_Mayorista": "$9.550,00",
+      "promo": "15%",
+      "Precio_Promo": "$9.000,00",
+      "Precio_Promo_Mayorista": "$8.100,00"
     },
     {
       "Id": "556",
@@ -19547,11 +19547,11 @@
       "Tipo": "Rentable",
       "Precio_Venta": "$10.600,00",
       "Uni Dto": "2",
-      "Dto": "6%",
-      "Precio_Mayorista": "$9.950,00",
-      "promo": "",
-      "Precio_Promo": "$10.600,00",
-      "Precio_Promo_Mayorista": "$9.950,00"
+      "Dto": "10%",
+      "Precio_Mayorista": "$9.550,00",
+      "promo": "15%",
+      "Precio_Promo": "$9.000,00",
+      "Precio_Promo_Mayorista": "$8.100,00"
     },
     {
       "Id": "557",
@@ -19622,11 +19622,11 @@
       "Tipo": "Rentable",
       "Precio_Venta": "$500,00",
       "Uni Dto": "3",
-      "Dto": "15%",
-      "Precio_Mayorista": "$450,00",
+      "Dto": "20%",
+      "Precio_Mayorista": "$400,00",
       "promo": "",
       "Precio_Promo": "$500,00",
-      "Precio_Promo_Mayorista": "$450,00"
+      "Precio_Promo_Mayorista": "$400,00"
     },
     {
       "Id": "562",
@@ -19651,12 +19651,12 @@
       "Subcategoria": "Conservas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.750,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.750,00",
-      "promo": "15%",
-      "Precio_Promo": "$1.500,00",
-      "Precio_Promo_Mayorista": "$1.500,00"
+      "Uni Dto": "4",
+      "Dto": "8%",
+      "Precio_Mayorista": "$1.600,00",
+      "promo": "",
+      "Precio_Promo": "$1.750,00",
+      "Precio_Promo_Mayorista": "$1.600,00"
     },
     {
       "Id": "564",
@@ -19666,12 +19666,12 @@
       "Subcategoria": "Utensilios de Limpieza",
       "Tipo": "Rentable",
       "Precio_Venta": "$3.800,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$3.800,00",
-      "promo": "15%",
-      "Precio_Promo": "$3.250,00",
-      "Precio_Promo_Mayorista": "$3.250,00"
+      "Uni Dto": "2",
+      "Dto": "10%",
+      "Precio_Mayorista": "$3.400,00",
+      "promo": "",
+      "Precio_Promo": "$3.800,00",
+      "Precio_Promo_Mayorista": "$3.400,00"
     },
     {
       "Id": "565",
@@ -19681,12 +19681,12 @@
       "Subcategoria": "Utensilios de Limpieza",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.300,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.300,00",
-      "promo": "25%",
-      "Precio_Promo": "$1.000,00",
-      "Precio_Promo_Mayorista": "$1.000,00"
+      "Uni Dto": "2",
+      "Dto": "15%",
+      "Precio_Mayorista": "$1.100,00",
+      "promo": "",
+      "Precio_Promo": "$1.300,00",
+      "Precio_Promo_Mayorista": "$1.100,00"
     },
     {
       "Id": "566",
@@ -19696,12 +19696,12 @@
       "Subcategoria": "Utensilios de Limpieza",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.550,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.550,00",
-      "promo": "20%",
-      "Precio_Promo": "$1.250,00",
-      "Precio_Promo_Mayorista": "$1.250,00"
+      "Uni Dto": "3",
+      "Dto": "10%",
+      "Precio_Mayorista": "$1.400,00",
+      "promo": "",
+      "Precio_Promo": "$1.550,00",
+      "Precio_Promo_Mayorista": "$1.400,00"
     },
     {
       "Id": "567",
@@ -19711,12 +19711,12 @@
       "Subcategoria": "Utensilios de Limpieza",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.150,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.150,00",
-      "promo": "25%",
-      "Precio_Promo": "$850,00",
-      "Precio_Promo_Mayorista": "$850,00"
+      "Uni Dto": "3",
+      "Dto": "12%",
+      "Precio_Mayorista": "$1.000,00",
+      "promo": "",
+      "Precio_Promo": "$1.150,00",
+      "Precio_Promo_Mayorista": "$1.000,00"
     },
     {
       "Id": "568",
@@ -19726,12 +19726,12 @@
       "Subcategoria": "Utensilios de Limpieza",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.000,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$2.000,00",
-      "promo": "15%",
-      "Precio_Promo": "$1.700,00",
-      "Precio_Promo_Mayorista": "$1.700,00"
+      "Uni Dto": "2",
+      "Dto": "10%",
+      "Precio_Mayorista": "$1.800,00",
+      "promo": "",
+      "Precio_Promo": "$2.000,00",
+      "Precio_Promo_Mayorista": "$1.800,00"
     },
     {
       "Id": "569",
@@ -19741,11 +19741,11 @@
       "Subcategoria": "Galletas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.700,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.700,00",
-      "promo": "10%",
-      "Precio_Promo": "$1.550,00",
+      "Uni Dto": "3",
+      "Dto": "8%",
+      "Precio_Mayorista": "$1.550,00",
+      "promo": "",
+      "Precio_Promo": "$1.700,00",
       "Precio_Promo_Mayorista": "$1.550,00"
     },
     {
@@ -19756,11 +19756,11 @@
       "Subcategoria": "Galletas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.700,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.700,00",
-      "promo": "10%",
-      "Precio_Promo": "$1.550,00",
+      "Uni Dto": "3",
+      "Dto": "8%",
+      "Precio_Mayorista": "$1.550,00",
+      "promo": "",
+      "Precio_Promo": "$1.700,00",
       "Precio_Promo_Mayorista": "$1.550,00"
     },
     {
@@ -19771,11 +19771,11 @@
       "Subcategoria": "Galletas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.700,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.700,00",
-      "promo": "10%",
-      "Precio_Promo": "$1.550,00",
+      "Uni Dto": "3",
+      "Dto": "8%",
+      "Precio_Mayorista": "$1.550,00",
+      "promo": "",
+      "Precio_Promo": "$1.700,00",
       "Precio_Promo_Mayorista": "$1.550,00"
     },
     {
@@ -19786,11 +19786,11 @@
       "Subcategoria": "Tostadas y Galletas de Agua",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.300,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$2.300,00",
-      "promo": "10%",
-      "Precio_Promo": "$2.050,00",
+      "Uni Dto": "3",
+      "Dto": "10%",
+      "Precio_Mayorista": "$2.050,00",
+      "promo": "",
+      "Precio_Promo": "$2.300,00",
       "Precio_Promo_Mayorista": "$2.050,00"
     },
     {
@@ -19801,11 +19801,11 @@
       "Subcategoria": "Tostadas y Galletas de Agua",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.300,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$2.300,00",
-      "promo": "10%",
-      "Precio_Promo": "$2.050,00",
+      "Uni Dto": "3",
+      "Dto": "10%",
+      "Precio_Mayorista": "$2.050,00",
+      "promo": "",
+      "Precio_Promo": "$2.300,00",
       "Precio_Promo_Mayorista": "$2.050,00"
     },
     {
@@ -19816,12 +19816,12 @@
       "Subcategoria": "Snacks Saludables",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.100,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$2.100,00",
-      "promo": "20%",
-      "Precio_Promo": "$1.700,00",
-      "Precio_Promo_Mayorista": "$1.700,00"
+      "Uni Dto": "2",
+      "Dto": "10%",
+      "Precio_Mayorista": "$1.900,00",
+      "promo": "",
+      "Precio_Promo": "$2.100,00",
+      "Precio_Promo_Mayorista": "$1.900,00"
     },
     {
       "Id": "575",
@@ -19831,12 +19831,12 @@
       "Subcategoria": "Snacks Saludables",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.100,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$2.100,00",
-      "promo": "20%",
-      "Precio_Promo": "$1.700,00",
-      "Precio_Promo_Mayorista": "$1.700,00"
+      "Uni Dto": "2",
+      "Dto": "10%",
+      "Precio_Mayorista": "$1.900,00",
+      "promo": "",
+      "Precio_Promo": "$2.100,00",
+      "Precio_Promo_Mayorista": "$1.900,00"
     },
     {
       "Id": "576",
@@ -19846,12 +19846,12 @@
       "Subcategoria": "Baño",
       "Tipo": "Rentable",
       "Precio_Venta": "$4.600,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$4.600,00",
-      "promo": "10%",
-      "Precio_Promo": "$4.150,00",
-      "Precio_Promo_Mayorista": "$4.150,00"
+      "Uni Dto": "2",
+      "Dto": "8%",
+      "Precio_Mayorista": "$4.250,00",
+      "promo": "",
+      "Precio_Promo": "$4.600,00",
+      "Precio_Promo_Mayorista": "$4.250,00"
     },
     {
       "Id": "577",
@@ -19861,12 +19861,12 @@
       "Subcategoria": "Baño",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.000,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$2.000,00",
-      "promo": "10%",
-      "Precio_Promo": "$1.800,00",
-      "Precio_Promo_Mayorista": "$1.800,00"
+      "Uni Dto": "2",
+      "Dto": "8%",
+      "Precio_Mayorista": "$1.850,00",
+      "promo": "",
+      "Precio_Promo": "$2.000,00",
+      "Precio_Promo_Mayorista": "$1.850,00"
     },
     {
       "Id": "578",
@@ -19876,12 +19876,12 @@
       "Subcategoria": "Galletas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.600,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.600,00",
-      "promo": "15%",
-      "Precio_Promo": "$1.350,00",
-      "Precio_Promo_Mayorista": "$1.350,00"
+      "Uni Dto": "3",
+      "Dto": "8%",
+      "Precio_Mayorista": "$1.450,00",
+      "promo": "",
+      "Precio_Promo": "$1.600,00",
+      "Precio_Promo_Mayorista": "$1.450,00"
     },
     {
       "Id": "579",
@@ -19891,12 +19891,12 @@
       "Subcategoria": "Galletas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.600,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.600,00",
-      "promo": "15%",
-      "Precio_Promo": "$1.350,00",
-      "Precio_Promo_Mayorista": "$1.350,00"
+      "Uni Dto": "3",
+      "Dto": "8%",
+      "Precio_Mayorista": "$1.450,00",
+      "promo": "",
+      "Precio_Promo": "$1.600,00",
+      "Precio_Promo_Mayorista": "$1.450,00"
     },
     {
       "Id": "580",
@@ -19906,12 +19906,12 @@
       "Subcategoria": "Galletas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.600,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.600,00",
-      "promo": "15%",
-      "Precio_Promo": "$1.350,00",
-      "Precio_Promo_Mayorista": "$1.350,00"
+      "Uni Dto": "3",
+      "Dto": "8%",
+      "Precio_Mayorista": "$1.450,00",
+      "promo": "",
+      "Precio_Promo": "$1.600,00",
+      "Precio_Promo_Mayorista": "$1.450,00"
     },
     {
       "Id": "581",
@@ -19921,12 +19921,12 @@
       "Subcategoria": "Galletas",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.600,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.600,00",
-      "promo": "15%",
-      "Precio_Promo": "$1.350,00",
-      "Precio_Promo_Mayorista": "$1.350,00"
+      "Uni Dto": "3",
+      "Dto": "8%",
+      "Precio_Mayorista": "$1.450,00",
+      "promo": "",
+      "Precio_Promo": "$1.600,00",
+      "Precio_Promo_Mayorista": "$1.450,00"
     },
     {
       "Id": "582",
@@ -19939,9 +19939,9 @@
       "Uni Dto": "",
       "Dto": "",
       "Precio_Mayorista": "$2.650,00",
-      "promo": "",
-      "Precio_Promo": "$2.650,00",
-      "Precio_Promo_Mayorista": "$2.650,00"
+      "promo": "5%",
+      "Precio_Promo": "$2.500,00",
+      "Precio_Promo_Mayorista": "$2.500,00"
     },
     {
       "Id": "583",
@@ -19954,9 +19954,9 @@
       "Uni Dto": "",
       "Dto": "",
       "Precio_Mayorista": "$4.400,00",
-      "promo": "",
-      "Precio_Promo": "$4.400,00",
-      "Precio_Promo_Mayorista": "$4.400,00"
+      "promo": "5%",
+      "Precio_Promo": "$4.200,00",
+      "Precio_Promo_Mayorista": "$4.200,00"
     },
     {
       "Id": "584",
@@ -19969,9 +19969,9 @@
       "Uni Dto": "",
       "Dto": "",
       "Precio_Mayorista": "$1.800,00",
-      "promo": "",
-      "Precio_Promo": "$1.800,00",
-      "Precio_Promo_Mayorista": "$1.800,00"
+      "promo": "10%",
+      "Precio_Promo": "$1.600,00",
+      "Precio_Promo_Mayorista": "$1.600,00"
     },
     {
       "Id": "585",
@@ -20014,9 +20014,9 @@
       "Uni Dto": "",
       "Dto": "",
       "Precio_Mayorista": "$1.550,00",
-      "promo": "",
-      "Precio_Promo": "$1.550,00",
-      "Precio_Promo_Mayorista": "$1.550,00"
+      "promo": "10%",
+      "Precio_Promo": "$1.400,00",
+      "Precio_Promo_Mayorista": "$1.400,00"
     },
     {
       "Id": "588",
