@@ -476,6 +476,15 @@ function renderCatalogo() {
   registrarEventoMetaB2C('init');
 }
 
+// Selección editorial B2C; el café conserva la presentación solicitada.
+const DESCUENTOS_LANDING_B2C = [
+  { grupo: '118', variante: '177' },
+  { grupo: '201' },
+  { grupo: '316' },
+  { grupo: '287' },
+  { grupo: '62' }
+];
+
 // Selección breve de la landing: descuentos B2C o nuevos B2B.
 function renderNuevosIngresos() {
   const cont = document.getElementById('nuevos-grid');
@@ -483,18 +492,20 @@ function renderNuevosIngresos() {
 
   cont.innerHTML = '';
   const seccion = document.getElementById('nuevos-ingresos');
-  const orden = CANAL === 'B2C' ? [...ORDEN_NUEVOS_LANDING_B2C, ...NUEVOS] : NUEVOS;
-
-  const items = Object.entries(catalogo)
-    .filter(([, vars]) => CANAL === 'B2C' ? vars.some(v => tienePromo(v)) : grupoTieneNuevo(vars))
-    // Descuentos B2C conservan el orden del catálogo; B2B sigue el orden de Nuevos.
-    .sort(([, varsA], [, varsB]) => {
-      if (CANAL === 'B2C') return 0;
-      const indice = vars => Math.min(...vars.filter(v => esNuevo(v['Id']))
-        .map(v => orden.indexOf(String(v['Id']))));
-      return indice(varsA) - indice(varsB);
+  const items = CANAL === 'B2C'
+    ? DESCUENTOS_LANDING_B2C.flatMap(({ grupo, variante }) => {
+      const vars = catalogo[grupo];
+      if (!vars || !vars.some(v => tienePromo(v) && (!variante || String(v.Id) === variante))) return [];
+      return [[grupo, vars, variante]];
     })
-    .slice(0, 5);
+    : Object.entries(catalogo)
+      .filter(([, vars]) => grupoTieneNuevo(vars))
+      .sort(([, varsA], [, varsB]) => {
+        const indice = vars => Math.min(...vars.filter(v => esNuevo(v['Id']))
+          .map(v => NUEVOS.indexOf(String(v['Id']))));
+        return indice(varsA) - indice(varsB);
+      })
+      .slice(0, 5);
 
   // Ocultar la sección cuando no haya productos elegibles.
   if (!items.length) {
@@ -503,7 +514,7 @@ function renderNuevosIngresos() {
   }
   if (seccion) seccion.style.display = '';
 
-  items.forEach(([gid, vars]) => cont.appendChild(crearCardNuevo(gid, vars)));
+  items.forEach(([gid, vars, variante]) => cont.appendChild(crearCardNuevo(gid, vars, variante)));
   cont.appendChild(crearCardVerTodosNuevos());
 }
 
@@ -1077,12 +1088,12 @@ function buildVarianteLabel(v, vars) {
 }
 
 // Card de landing: representa la variante elegible y abre su detalle en el catálogo.
-function crearCardNuevo(gid, vars) {
+function crearCardNuevo(gid, vars, variantePreferida) {
   const g = grupos[gid] || {};
   const nombre = g.nombre || vars[0]['Producto'] || 'Producto';
   const marca  = g.marca  || vars[0]['Marca']    || '';
   const cat    = g.categoria || vars[0]['Categoria'] || '';
-  const v = vars.find(variante => CANAL === 'B2C' ? tienePromo(variante) : esNuevo(variante['Id'])) || vars[0];
+  const v = vars.find(variante => CANAL === 'B2C' ? tienePromo(variante) && (!variantePreferida || String(variante.Id) === variantePreferida) : esNuevo(variante['Id'])) || vars[0];
 
   const precio    = preciosDe(v).promo;
   const precioDto = preciosCantidadDe(v).promo;
@@ -1091,7 +1102,7 @@ function crearCardNuevo(gid, vars) {
 
   const card = document.createElement('div');
   card.className = 'card card-nuevo' + (CANAL === 'B2B' ? ' tiene-nuevo' : '');
-  card.addEventListener('click', () => mostrarCatalogoEspecial(CANAL === 'B2C' ? 'descuento' : 'nuevos', gid));
+  card.addEventListener('click', () => mostrarCatalogoEspecial(CANAL === 'B2C' ? 'descuento' : 'nuevos', gid, CANAL === 'B2C' ? String(v.Id) : undefined));
 
   const imgWrap = document.createElement('div');
   imgWrap.className = 'card-img-wrap';
@@ -3351,7 +3362,7 @@ function abrirCatalogoDesdeBarra() {
   mostrarCatalogo('Todos');
 }
 
-function mostrarCatalogoEspecial(tipo, gid) {
+function mostrarCatalogoEspecial(tipo, gid, varianteId) {
   const filtro = FILTROS_ESPECIALES[tipo];
   if (!filtro) return;
 
@@ -3365,7 +3376,7 @@ function mostrarCatalogoEspecial(tipo, gid) {
   const vars = catalogo[gid];
   const indiceNuevo = tipo === 'nuevos'
     ? vars.findIndex(v => esNuevo(v['Id']))
-    : vars.findIndex(v => tienePromo(v));
+    : vars.findIndex(v => tienePromo(v) && (!varianteId || String(v.Id) === varianteId));
 
   // El catálogo y su filtro ya se renderizaron antes de crear el modal: así
   // la vuelta atrás deja al usuario en el contexto correcto.
