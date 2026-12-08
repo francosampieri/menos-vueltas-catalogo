@@ -18616,12 +18616,12 @@
       "Subcategoria": "Jugos",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.450,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.450,00",
-      "promo": "20%",
-      "Precio_Promo": "$1.150,00",
-      "Precio_Promo_Mayorista": "$1.150,00"
+      "Uni Dto": "3",
+      "Dto": "10%",
+      "Precio_Mayorista": "$1.300,00",
+      "promo": "",
+      "Precio_Promo": "$1.450,00",
+      "Precio_Promo_Mayorista": "$1.300,00"
     },
     {
       "Id": "494",
@@ -18631,12 +18631,12 @@
       "Subcategoria": "Jugos",
       "Tipo": "Rentable",
       "Precio_Venta": "$1.450,00",
-      "Uni Dto": "",
-      "Dto": "",
-      "Precio_Mayorista": "$1.450,00",
-      "promo": "20%",
-      "Precio_Promo": "$1.150,00",
-      "Precio_Promo_Mayorista": "$1.150,00"
+      "Uni Dto": "3",
+      "Dto": "10%",
+      "Precio_Mayorista": "$1.300,00",
+      "promo": "",
+      "Precio_Promo": "$1.450,00",
+      "Precio_Promo_Mayorista": "$1.300,00"
     },
     {
       "Id": "496",
@@ -18646,12 +18646,12 @@
       "Subcategoria": "Jugos",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.200,00",
-      "Uni Dto": "3",
-      "Dto": "10%",
-      "Precio_Mayorista": "$2.000,00",
-      "promo": "",
-      "Precio_Promo": "$2.200,00",
-      "Precio_Promo_Mayorista": "$2.000,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$2.200,00",
+      "promo": "15%",
+      "Precio_Promo": "$1.850,00",
+      "Precio_Promo_Mayorista": "$1.850,00"
     },
     {
       "Id": "497",
@@ -18661,12 +18661,12 @@
       "Subcategoria": "Jugos",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.200,00",
-      "Uni Dto": "3",
-      "Dto": "10%",
-      "Precio_Mayorista": "$2.000,00",
-      "promo": "",
-      "Precio_Promo": "$2.200,00",
-      "Precio_Promo_Mayorista": "$2.000,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$2.200,00",
+      "promo": "15%",
+      "Precio_Promo": "$1.850,00",
+      "Precio_Promo_Mayorista": "$1.850,00"
     },
     {
       "Id": "498",
@@ -18676,12 +18676,12 @@
       "Subcategoria": "Jugos",
       "Tipo": "Rentable",
       "Precio_Venta": "$2.200,00",
-      "Uni Dto": "3",
-      "Dto": "10%",
-      "Precio_Mayorista": "$2.000,00",
-      "promo": "",
-      "Precio_Promo": "$2.200,00",
-      "Precio_Promo_Mayorista": "$2.000,00"
+      "Uni Dto": "",
+      "Dto": "",
+      "Precio_Mayorista": "$2.200,00",
+      "promo": "15%",
+      "Precio_Promo": "$1.850,00",
+      "Precio_Promo_Mayorista": "$1.850,00"
     },
     {
       "Id": "499",
