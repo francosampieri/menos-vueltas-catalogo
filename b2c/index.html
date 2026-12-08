@@ -221,6 +221,24 @@
        hero conserva su propio HTML; el carrusel sólo aporta navegación. -->
   <section class="multihero" data-multihero aria-roledescription="carrusel" aria-label="Mensajes destacados">
     <div class="multihero-track" data-multihero-track>
+      <!-- Hero institucional: primer bloque. -->
+      <article class="multihero-slide multihero-slide--standard" data-multihero-slide>
+        <section class="hero-standard">
+          <picture class="hero-standard__art">
+            <source media="(max-width: 700px)" srcset="hero-estandar-mobile.png">
+            <img src="hero-estandar-desktop.png" alt="Bolsas reutilizables con compras junto a la entrada de un hogar">
+          </picture>
+          <div class="hero-standard__content">
+            <h1 class="hero-standard__title">Menos Vueltas</h1>
+            <p class="hero-standard__subtitle">Más tiempo para vos</p>
+            <div class="hero-standard__actions">
+              <button class="hero-standard__primary" type="button" onclick="mostrarCatalogoCompleto()">Ver catálogo</button>
+              <button class="hero-standard__secondary" type="button" onclick="scrollLanding('como-comprar')">Cómo comprar</button>
+            </div>
+          </div>
+        </section>
+      </article>
+
       <!-- Clásicos: artes limpios; título, bajada y acciones en HTML. -->
       <article class="multihero-slide multihero-slide--actual" data-multihero-slide>
         <section class="hero-clasicos">
@@ -234,24 +252,6 @@
             <div class="hero-clasicos__actions">
               <button class="hero-clasicos__primary" type="button" data-vista-evento data-evento-id="clasicos-cocina">Ver selección</button>
               <button class="hero-clasicos__secondary" type="button" onclick="mostrarCatalogoCompleto()">Ver catálogo</button>
-            </div>
-          </div>
-        </section>
-      </article>
-
-      <!-- Hero estándar: segundo bloque. -->
-      <article class="multihero-slide multihero-slide--standard" data-multihero-slide>
-        <section class="hero-standard">
-          <picture class="hero-standard__art">
-            <source media="(max-width: 700px)" srcset="hero-estandar-mobile.png">
-            <img src="hero-estandar-desktop.png" alt="Bolsas reutilizables con compras junto a la entrada de un hogar">
-          </picture>
-          <div class="hero-standard__content">
-            <h1 class="hero-standard__title">Menos Vueltas</h1>
-            <p class="hero-standard__subtitle">Más tiempo para vos</p>
-            <div class="hero-standard__actions">
-              <button class="hero-standard__primary" type="button" onclick="mostrarCatalogoCompleto()">Ver catálogo</button>
-              <button class="hero-standard__secondary" type="button" onclick="scrollLanding('como-comprar')">Cómo comprar</button>
             </div>
           </div>
         </section>
@@ -287,7 +287,7 @@
     <div class="multihero-dots" data-multihero-dots aria-label="Posición del hero"></div>
   </section>
 
-  <!-- Nuevos ingresos: una selección breve en la landing. Cada card lleva
+  <!-- Descuentos de la semana: una selección breve en la landing. Cada card lleva
        al catálogo filtrado y abre allí el detalle del producto. -->
   <section id="nuevos-ingresos" class="destacados-strip nuevos-strip">
     <div class="destacados-strip-inner">
@@ -296,9 +296,9 @@
           <span class="destacados-icono" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.6 6.3 6.8.5-5.2 4.4 1.6 6.6L12 16.3 6.2 19.8l1.6-6.6L2.6 8.8l6.8-.5z"/></svg>
           </span>
-          <h2 class="destacados-strip-title">Nuevos ingresos</h2>
+          <h2 class="destacados-strip-title">Descuentos de la semana</h2>
         </div>
-        <button class="btn-ghost-dark nuevos-ver-todos" onclick="mostrarCatalogoEspecial('nuevos')">Ver todos</button>
+        <button class="btn-ghost-dark nuevos-ver-todos" onclick="mostrarCatalogoEspecial('descuento')">Ver todos</button>
       </div>
       <div class="destacados-scroller">
         <button class="destacados-arrow destacados-arrow--prev" id="nuevosPrev" aria-label="Ver anteriores">

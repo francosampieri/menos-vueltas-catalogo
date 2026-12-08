@@ -16,7 +16,8 @@ function render(channel, products) {
   const section = { style: {} };
   const context = {
     CANAL: channel,
-    catalogo: Object.fromEntries(products.map(([id,gid])=>[gid,[{Id:id}]])),
+    catalogo: Object.fromEntries(products.map(([id,gid,promo])=>[gid,[{Id:id, promo}]])),
+    tienePromo:v=>!!v.promo,
     document: {getElementById:id=>id==='nuevos-grid'?{innerHTML:'',appendChild:card=>cards.push(card)}:section},
     crearCardNuevo:gid=>({gid}),
     crearCardVerTodosNuevos:()=>({all:true})
@@ -27,18 +28,65 @@ function render(channel, products) {
 
 const products = [['563','298'],['564','299'],['582','311'],['583','312'],['584','313'],['585','314'],['587','316'],['588','317']];
 
-test('shows rice, Chef puree, tallarin, cream and sugar in the B2C landing order', () => {
-  const cards = render('B2C',products);
-  assert.deepEqual(cards.filter(card=>!card.all).map(card=>card.gid),['316','313','314','311','317']);
+test('shows only discounted groups in the B2C landing', () => {
+  const cards = render('B2C',[['563','298',true],['564','299',false],['582','311',true]]);
+  assert.deepEqual(cards.filter(card=>!card.all).map(card=>card.gid),['298','311']);
   assert.equal(cards.at(-1).all,true);
 });
 
-test('skips missing products and fills the strip with another eligible new product', () => {
-  const cards = render('B2C',products.filter(([id])=>id!=='587'));
-  assert.deepEqual(cards.filter(card=>!card.all).map(card=>card.gid),['313','314','311','317','298']);
+test('hides the B2C strip when no products are discounted', () => {
+  assert.deepEqual(render('B2C', [['563','298',false]]), []);
 });
 
 test('preserves the existing B2B order independently of the B2C landing selection', () => {
   const cards = render('B2B',[['484','b'],['541','c'],['532','a']]);
   assert.deepEqual(cards.filter(card=>!card.all).map(card=>card.gid),['a','b','c']);
+});
+
+
+test('limits the discounted strip to five groups', () => {
+  const cards = render('B2C', Array.from({length: 7}, (_, i) => [String(i), `g${i}`, true]));
+  assert.equal(cards.filter(card => !card.all).length, 5);
+});
+
+test('B2C heading and both landing actions target discounts', () => {
+  const html = fs.readFileSync(path.join(__dirname, '..', 'b2c', 'index.html'), 'utf8');
+  assert.match(html, /Descuentos de la semana<\/h2>/);
+  assert.match(html, /onclick="mostrarCatalogoEspecial\('descuento'\)">Ver todos/);
+  const card = source.match(/function crearCardNuevo\(gid, vars\) \{[\s\S]*?\n\}/)[0];
+  const cta = source.match(/function crearCardVerTodosNuevos\(\) \{[\s\S]*?\n\}/)[0];
+  assert.match(card, /CANAL === 'B2C' \? tienePromo\(variante\) : esNuevo/);
+  assert.match(card, /mostrarCatalogoEspecial\(CANAL === 'B2C' \? 'descuento' : 'nuevos', gid\)/);
+  assert.match(cta, /mostrarCatalogoEspecial\(CANAL === 'B2C' \? 'descuento' : 'nuevos'\)/);
+});
+
+
+test('discount card chooses the discounted variant and opens its group through the discount filter', () => {
+  const block = source.match(/function crearCardNuevo\(gid, vars\) \{[\s\S]*?\n\}/)[0];
+  const nodes = [];
+  const createElement = () => {
+    const node = { children: [], classList: {add() {}}, appendChild(child) { this.children.push(child); }, append(...children) { this.children.push(...children); }, addEventListener(event, fn) { this[event] = fn; } };
+    nodes.push(node);
+    return node;
+  };
+  let navigation, displayed;
+  const context = {CANAL:'B2C', grupos:{}, document:{createElement}, tienePromo:v=>v.discount,
+    esNuevo:()=>false, preciosDe:v=>({promo:v.price}), preciosCantidadDe:()=>({promo:null}),
+    mostrarCatalogoEspecial:(...args)=>navigation=args, getEmoji:()=>'', buildVarianteLabel:v=>v.Id,
+    htmlPrecioCard:v=>(displayed=v.Id), productoNoDisponible:()=>false, etiquetaPromo:()=>'', badgeNuevo:()=>({})};
+  vm.runInNewContext(`${block}; card = crearCardNuevo('group', [{Id:'regular',price:100}, {Id:'sale',price:80,discount:true}]);`, context);
+  assert.equal(displayed, 'sale');
+  context.card.click();
+  assert.deepEqual(navigation, ['descuento', 'group']);
+});
+
+test('trailing card opens the appropriate filter for each channel', () => {
+  const block = source.match(/function crearCardVerTodosNuevos\(\) \{[\s\S]*?\n\}/)[0];
+  for (const [channel, expected] of [['B2C','descuento'],['B2B','nuevos']]) {
+    let selected;
+    const card = {setAttribute(){}, addEventListener(event, fn){this[event]=fn;}};
+    const context = {CANAL:channel, document:{createElement:()=>card}, mostrarCatalogoEspecial:filter=>selected=filter};
+    vm.runInNewContext(`${block}; crearCardVerTodosNuevos().click();`, context);
+    assert.equal(selected, expected);
+  }
 });

@@ -476,8 +476,7 @@ function renderCatalogo() {
   registrarEventoMetaB2C('init');
 }
 
-// Sección "Nuevos ingresos" de la landing. Solo muestra una selección breve:
-// el catálogo con el filtro Nuevos permite recorrer la colección completa.
+// Selección breve de la landing: descuentos B2C o nuevos B2B.
 function renderNuevosIngresos() {
   const cont = document.getElementById('nuevos-grid');
   if (!cont) return;
@@ -487,17 +486,17 @@ function renderNuevosIngresos() {
   const orden = CANAL === 'B2C' ? [...ORDEN_NUEVOS_LANDING_B2C, ...NUEVOS] : NUEVOS;
 
   const items = Object.entries(catalogo)
-    .filter(([, vars]) => grupoTieneNuevo(vars))
-    // Los destacados de B2C van primero; el resto conserva el orden de alta.
+    .filter(([, vars]) => CANAL === 'B2C' ? vars.some(v => tienePromo(v)) : grupoTieneNuevo(vars))
+    // Descuentos B2C conservan el orden del catálogo; B2B sigue el orden de Nuevos.
     .sort(([, varsA], [, varsB]) => {
+      if (CANAL === 'B2C') return 0;
       const indice = vars => Math.min(...vars.filter(v => esNuevo(v['Id']))
         .map(v => orden.indexOf(String(v['Id']))));
       return indice(varsA) - indice(varsB);
     })
     .slice(0, 5);
 
-  // Si no hay ningún producto nuevo activo/cargado, ocultamos la sección entera
-  // en vez de mostrarla vacía.
+  // Ocultar la sección cuando no haya productos elegibles.
   if (!items.length) {
     if (seccion) seccion.style.display = 'none';
     return;
@@ -512,9 +511,9 @@ function crearCardVerTodosNuevos() {
   const card = document.createElement('button');
   card.type = 'button';
   card.className = 'card card-nuevos-cta';
-  card.setAttribute('aria-label', 'Ver todos los nuevos ingresos');
+  card.setAttribute('aria-label', CANAL === 'B2C' ? 'Ver todos los descuentos' : 'Ver todos los nuevos ingresos');
   card.innerHTML = '<span class="nuevos-cta-texto">Ver todos</span>';
-  card.addEventListener('click', () => mostrarCatalogoEspecial('nuevos'));
+  card.addEventListener('click', () => mostrarCatalogoEspecial(CANAL === 'B2C' ? 'descuento' : 'nuevos'));
   return card;
 }
 
@@ -1077,14 +1076,13 @@ function buildVarianteLabel(v, vars) {
   return partes.join(' · ');
 }
 
-// Card de nuevo ingreso: versión estática para la landing. Representa la
-// variante nueva del grupo y lleva al catálogo antes de abrir su detalle.
+// Card de landing: representa la variante elegible y abre su detalle en el catálogo.
 function crearCardNuevo(gid, vars) {
   const g = grupos[gid] || {};
   const nombre = g.nombre || vars[0]['Producto'] || 'Producto';
   const marca  = g.marca  || vars[0]['Marca']    || '';
   const cat    = g.categoria || vars[0]['Categoria'] || '';
-  const v = vars.find(variante => esNuevo(variante['Id'])) || vars[0];
+  const v = vars.find(variante => CANAL === 'B2C' ? tienePromo(variante) : esNuevo(variante['Id'])) || vars[0];
 
   const precio    = preciosDe(v).promo;
   const precioDto = preciosCantidadDe(v).promo;
@@ -1092,8 +1090,8 @@ function crearCardNuevo(gid, vars) {
   const hayDto    = uniDto > 0 && precioDto !== null;
 
   const card = document.createElement('div');
-  card.className = 'card card-nuevo tiene-nuevo';
-  card.addEventListener('click', () => mostrarCatalogoEspecial('nuevos', gid));
+  card.className = 'card card-nuevo' + (CANAL === 'B2B' ? ' tiene-nuevo' : '');
+  card.addEventListener('click', () => mostrarCatalogoEspecial(CANAL === 'B2C' ? 'descuento' : 'nuevos', gid));
 
   const imgWrap = document.createElement('div');
   imgWrap.className = 'card-img-wrap';
@@ -1162,8 +1160,10 @@ function crearCardNuevo(gid, vars) {
     imgWrap.classList.add('tiene-promo');
     imgWrap.appendChild(badgePromo(etDest));
   }
-  imgWrap.classList.add('tiene-nuevo');
-  imgWrap.appendChild(badgeNuevo());
+  if (CANAL === 'B2B') {
+    imgWrap.classList.add('tiene-nuevo');
+    imgWrap.appendChild(badgeNuevo());
+  }
 
   return card;
 }

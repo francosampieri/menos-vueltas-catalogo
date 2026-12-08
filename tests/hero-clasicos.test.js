@@ -12,11 +12,11 @@ function slides(source) {
   return [...source.matchAll(/<article\b[^>]*data-multihero-slide[^>]*>([\s\S]*?)<\/article>/g)].map(([, html]) => html);
 }
 
-test('orders B2C as Clasicos, standard and Comer mejor without changing B2B', () => {
+test('orders B2C as standard, Clasicos and Comer mejor without changing B2B', () => {
   const b2c = slides(landing);
   assert.equal(b2c.length, 3);
-  assert.match(b2c[0], /class="hero-clasicos"/);
-  assert.match(b2c[1], /class="hero-standard"/);
+  assert.match(b2c[0], /class="hero-standard"/);
+  assert.match(b2c[1], /class="hero-clasicos"/);
   assert.match(b2c[2], /class="hero-comer-mejor"/);
   const b2b = fs.readFileSync(path.join(root, 'b2b', 'index.html'), 'utf8');
   assert.equal(slides(b2b).length, 2);
@@ -24,7 +24,7 @@ test('orders B2C as Clasicos, standard and Comer mejor without changing B2B', ()
 });
 
 test('publishes responsive clean art with editable title, description and catalog action', () => {
-  const hero = slides(landing)[0];
+  const hero = slides(landing)[1];
   assert.match(hero, /<source media="\(max-width: 700px\)" srcset="hero-clasicos-mobile\.png">/);
   assert.match(hero, /<img src="hero-clasicos-desktop\.jpg" alt="">/);
   assert.match(hero, /hero-clasicos__title-main">Más Clásicos<\/span>/);
@@ -46,7 +46,7 @@ test('connects the Clasicos CTA to the six approved groups in editorial order', 
   assert.equal(campaign.active, true);
   assert.deepEqual([...campaign.groupIds], ['316', '314', '313', '311', '312', '317']);
   assert.equal(campaign.cta, 'Ver selección');
-  const button = slides(landing)[0].match(/<button[^>]*class="hero-clasicos__primary"[^>]*>Ver selección<\/button>/)?.[0];
+  const button = slides(landing)[1].match(/<button[^>]*class="hero-clasicos__primary"[^>]*>Ver selección<\/button>/)?.[0];
   assert.ok(button);
   assert.doesNotMatch(button, /\bhidden\b|aria-hidden="true"/);
   assert.match(button, /data-vista-evento\b[^>]*data-evento-id="clasicos-cocina"/);

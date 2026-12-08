@@ -53,7 +53,7 @@ test('ships the same ordered multihero structure in B2C and B2B without the reti
     assert.match(landing, /data-multihero-track/);
     assert.match(landing, /data-multihero-dots/);
     assert.match(landing, /multihero\.js/);
-    assert.ok(current >= 0 && current < standard, `${channel} must keep actual before standard`);
+    assert.ok(channel === 'b2c' ? standard < current : current < standard, `${channel} must keep its intended first slide`);
     assert.doesNotMatch(landing, /data-hero=/);
     assert.doesNotMatch(landing, /hero-promo/);
   }
